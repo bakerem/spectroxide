@@ -13,7 +13,7 @@ in Rust and integrated through Python; an analytic Green's-function
 approximation (Chluba 2013) is also provided for fast estimates.
 
 For physical background and derivations, see the
-`spectroxide paper (arXiv:2604.24838) <https://arxiv.org/abs/2604.24838>`_.
+`spectroxide paper (SciPost Phys. Codebases 90, 2026) <https://doi.org/10.21468/SciPostPhysCodeb.90>`_.
 
 
 Quick example

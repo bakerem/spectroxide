@@ -3,7 +3,7 @@ message: >-
   If you use spectroxide in your research, please cite the accompanying paper
   and Chluba & Sunyaev (2012). If you use the Green's function mode, please
   also cite Chluba (2013) and Chluba (2015).
-title: "spectroxide: a code package for computing cosmic microwave background spectral distortions"
+title: "spectroxide: A code package for computing cosmic microwave background spectral distortions"
 abstract: >-
   We present spectroxide, a code package for computing cosmic microwave background
   spectral distortions in which all ~12,000 lines of Rust code, Python interface,
@@ -16,9 +16,10 @@ abstract: >-
   spectra, and publicly available precomputed Green's function tables. We document
   the development as a case study in AI-assisted scientific computing, highlighting
   how domain expertise caught physics bugs (incorrect dimensional prefactors,
-  near-cancellation errors) that evaded the full automated test suite, and provide
-  recommendations for best practices in human--AI collaborative development of
-  scientific software. We make spectroxide publicly available on GitHub.
+  near-cancellation errors) that evaded the full automated test suite, and document
+  the practices and validation methodology we found effective for human-AI
+  collaborative development of scientific software. We make spectroxide publicly
+  available on GitHub.
 type: software
 authors:
   - family-names: Baker
@@ -33,8 +34,9 @@ authors:
     given-names: Siddharth
     email: smishras@bu.edu
     affiliation: "Faculty of Computing & Data Sciences and Physics Department, Boston University"
-version: 0.1.0
-date-released: 2026-04-27
+version: 1.0.0
+date-released: 2026-09-30
+doi: "10.21468/SciPostPhysCodeb.90-r1.0"
 license: MIT
 repository-code: "https://github.com/bakerem/spectroxide"
 url: "https://github.com/bakerem/spectroxide"
@@ -59,10 +61,17 @@ preferred-citation:
       given-names: Siddharth
       email: smishras@bu.edu
       affiliation: "Faculty of Computing & Data Sciences and Physics Department, Boston University"
-  title: "spectroxide: a code package for computing cosmic microwave background spectral distortions"
+  title: "spectroxide: A code package for computing cosmic microwave background spectral distortions"
+  journal: "SciPost Physics Codebases"
+  start: "90"
   year: 2026
-  url: "https://arxiv.org/abs/2604.24838"
+  date-published: 2026-12-02
+  doi: "10.21468/SciPostPhysCodeb.90"
+  url: "https://scipost.org/10.21468/SciPostPhysCodeb.90"
   identifiers:
+    - type: doi
+      value: "10.21468/SciPostPhysCodeb.90-r1.0"
+      description: "Codebase release 1.0 (SciPost bundle)"
     - type: other
       value: "arXiv:2604.24838"
       description: "arXiv preprint"

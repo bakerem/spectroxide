@@ -58,7 +58,7 @@ The ``injection`` argument to :func:`solve` is a ``dict`` with a
 ``"type"`` key and scenario-specific parameter keys.
 ``delta_rho`` is always a top-level argument (not an injection key).
 For the physics behind each scenario and full derivations, see the
-`spectroxide paper (arXiv:2604.24838) <https://arxiv.org/abs/2604.24838>`_.
+`spectroxide paper (SciPost Phys. Codebases 90, 2026) <https://doi.org/10.21468/SciPostPhysCodeb.90>`_.
 
 .. list-table::
    :header-rows: 1
